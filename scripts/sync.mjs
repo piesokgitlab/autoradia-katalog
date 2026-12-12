@@ -2,7 +2,7 @@
 // Stiahne hlavný zoznam z piesok.com, skontroluje ho a pri zmene ho uloží do docs/,
 // odkiaľ ho zverejní GitHub Pages. Upozornenia pre mail zapíše do .notify.json,
 // pošle ich až scripts/notify.mjs po úspešnom uložení.
-// Spúšťa sa v GitHub Actions (Node 20+), nič iné nepotrebuje.
+// Spúšťa sa v GitHub Actions (Node 24), nič iné nepotrebuje.
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
