@@ -11,3 +11,18 @@ v priečinku `docs/`.
 - **Núdzová úprava:** keď piesok.com nejde, uprav `docs/sk-radia-v1.json` priamo tu na GitHube.
   Uloženie ho hneď zverejní. Keď sa piesok.com vráti, úloha ho opäť prepíše hlavným zoznamom,
   preto rovnakú zmenu treba urobiť aj v Správcovi rádií.
+
+## Kde je zdroj a ako sa publikuje
+
+Priečinok `Zaloha-zoznamu/` je súčasťou projektu AutoRádiá SK na Forgejo (`pkucera/AutoRadiaSK`).
+Na GitHub (`piesokgitlab/autoradia-katalog`) sa publikuje cez samostatný git priečinok mimo projektu
+`C:\Users\pieso\.autoradia-katalog.git` (pracovný priečinok je tento adresár, kľúč
+`~/.ssh/github_autoradia_zaloha`):
+
+    git --git-dir=C:/Users/pieso/.autoradia-katalog.git pull --ff-only
+    git --git-dir=C:/Users/pieso/.autoradia-katalog.git add -A
+    git --git-dir=C:/Users/pieso/.autoradia-katalog.git commit -m "..."
+    git --git-dir=C:/Users/pieso/.autoradia-katalog.git push
+
+Súbory, ktoré mení úloha na GitHube (`docs/sk-radia-v1.json`, `state/`), hlavný projekt ignoruje.
+Hlavný zoznam je v projekte ako `sk-radia-v1.json`.
