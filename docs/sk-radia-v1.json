@@ -1,0 +1,637 @@
+{
+  "categories": [
+    {
+      "name": "Slovenské populárne",
+      "nameEn": "Slovak popular",
+      "color": "#FF2D6F",
+      "icon": "music.note.list",
+      "radios": ["slovensko", "fm", "funradio", "vlna", "expres", "europa2", "melody", "rock", "lumen"]
+    },
+    {
+      "name": "Internetové rádiá",
+      "nameEn": "Internet radio",
+      "color": "#8A2BFF",
+      "icon": "dot.radiowaves.left.and.right",
+      "radios": ["funradio-dance", "funradio-chill", "funradio-8090", "funradio-cz-sk", "funradio-milenialky", "funradio-vianoce", "vlna-gold", "vlna-balady", "vlna-party", "vlna-rock", "vlna-vianoce", "vlna-top1000", "expres-best-of-90s", "expres-klub-90", "expres-millennials", "expres-lovesongs", "expres-detske-hity", "europa2-top40", "europa2-zvuk-ulice", "europa2-radio-show", "europa2-fitness", "melody-najkrajsie-sladaky", "melody-best-of-80s", "melody-ceskoslovenska-diskoteka", "melody-filmove-hity", "melody-oldies-party", "rock-classic-rock", "rock-grunge-90s", "rock-hard-rock", "rock-rockove-balady", "beta-8090", "beta-cz-sk", "beta-jubilanti", "sirava-vianoce", "radiox", "radiox-alternativa", "radiox-chillout", "radiox-dance", "radiox-dnb", "radiox-folklor", "radiox-metal", "radiox-oldies", "radiox-mood", "kiks", "kiks-rock", "kiks-big80s", "kiks-big90s", "kiks-czsk"]
+    },
+    {
+      "name": "Regionálne",
+      "nameEn": "Regional",
+      "color": "#FF8A1F",
+      "icon": "mountain.2.fill",
+      "radios": ["viva", "beta", "bbfm", "sirava", "frontinus", "skyradio", "regina-stred", "regina-zapad", "regina-vychod"]
+    },
+    {
+      "name": "Slovenský rozhlas",
+      "nameEn": "Slovak Radio",
+      "color": "#12B5A6",
+      "icon": "antenna.radiowaves.left.and.right",
+      "radios": ["slovensko", "regina-zapad", "regina-stred", "regina-vychod", "devin", "fm", "patria", "rsi", "litera", "junior"]
+    },
+    {
+      "name": "Vianoce",
+      "nameEn": "Christmas",
+      "color": "#0EA5FF",
+      "icon": "snowflake",
+      "radios": ["funradio-vianoce", "vlna-vianoce", "melody", "sirava-vianoce"],
+      "radioVisibility": {
+        "melody": {
+          "visibleUntil": "2026-12-26T23:59:00+01:00"
+        }
+      }
+    }
+  ],
+  "radios": {
+    "slovensko": {
+      "name": "Rádio Slovensko",
+      "streamUrl": "https://icecast.stv.livebox.sk/slovensko_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/slovensko.png",
+      "description": "STVR • Naživo",
+      "descriptionEn": "STVR • Live",
+      "enabled": "false"
+    },
+    "fm": {
+      "name": "Rádio_FM",
+      "streamUrl": "https://icecast.stv.livebox.sk/fm_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/fm.png",
+      "description": "Alternatívna hudba & elektronika",
+      "descriptionEn": "Alternative music & electronica",
+      "enabled": "false"
+    },
+    "funradio": {
+      "name": "Fun Rádio",
+      "streamUrl": "https://stream.funradio.sk/fun128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/funradio.png",
+      "description": "Najlepšia hudba",
+      "descriptionEn": "The best music",
+      "enabled": "true"
+    },
+    "expres": {
+      "name": "Rádio Expres",
+      "streamUrl": "https://stream.bauermedia.sk/expres-hi.mp3",
+      "streamUrlBackup": "https://stream.bauermedia.sk/expres-lo.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/expres.png",
+      "description": "Najpočúvanejšie rádio",
+      "descriptionEn": "The most listened-to radio",
+      "metadataOrder": "title-artist",
+      "enabled": "true"
+    },
+    "europa2": {
+      "name": "Europa 2",
+      "streamUrl": "https://stream.bauermedia.sk/europa2-hi.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/europa2.png",
+      "description": "Hudba na maxximum",
+      "descriptionEn": "Music to the maxximum",
+      "metadataOrder": "title-artist",
+      "enabled": "true"
+    },
+    "funradio-cz-sk": {
+      "name": "Fun CZ-SK",
+      "streamUrl": "https://stream.funradio.sk:8000/cs128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/funradio-cz-sk.png",
+      "description": "Česko a Slovensko v hitoch",
+      "descriptionEn": "Czech and Slovak hits",
+      "enabled": "true"
+    },
+    "melody": {
+      "name": "Rádio Melody",
+      "streamUrl": "https://stream.bauermedia.sk/melody-hi.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/melody.png",
+      "description": "Hity vášho života",
+      "descriptionEn": "Hits of your life",
+      "metadataOrder": "title-artist",
+      "enabled": "true"
+    },
+    "rock": {
+      "name": "Rádio Rock",
+      "streamUrl": "https://stream.bauermedia.sk/rock-hi.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/rock.png",
+      "description": "Na plné gule!",
+      "descriptionEn": "At full blast!",
+      "metadataOrder": "title-artist",
+      "enabled": "true"
+    },
+    "funradio-dance": {
+      "name": "Fun Dance",
+      "streamUrl": "https://stream.funradio.sk/dance128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/funradio-dance.png",
+      "description": "Tanečné hity nonstop",
+      "descriptionEn": "Dance hits nonstop",
+      "enabled": "true"
+    },
+    "funradio-chill": {
+      "name": "Fun Chill",
+      "streamUrl": "https://stream.funradio.sk/chill128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/funradio-chill.png",
+      "description": "Pohodové tempo na oddych",
+      "descriptionEn": "An easy pace to unwind",
+      "enabled": "true"
+    },
+    "funradio-8090": {
+      "name": "Fun 80s a 90s",
+      "streamUrl": "https://stream.funradio.sk/80-90-128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/funradio-8090.png",
+      "description": "Legendy dvoch dekád",
+      "descriptionEn": "Legends of two decades",
+      "enabled": "true"
+    },
+    "funradio-milenialky": {
+      "name": "Fun Mileniálky",
+      "streamUrl": "https://stream.funradio.sk/milenialky128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/funradio-milenialky.png",
+      "description": "Hity generácie Y",
+      "descriptionEn": "Hits of Generation Y",
+      "enabled": "true"
+    },
+    "funradio-vianoce": {
+      "name": "Fun Vianoce",
+      "streamUrl": "https://stream.funradio.sk:8000/xmas128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/funradio-vianoce.png",
+      "description": "Vianočné hity nonstop",
+      "descriptionEn": "Christmas hits nonstop",
+      "visibleUntil": "2027-01-10T23:59:00+01:00",
+      "enabled": "true"
+    },
+    "vlna": {
+      "name": "Rádio Vlna",
+      "streamUrl": "https://stream.radiovlna.sk/vlna-hi.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/vlna.png",
+      "description": "Hity overené časom",
+      "descriptionEn": "Time-tested hits",
+      "enabled": "true"
+    },
+    "vlna-gold": {
+      "name": "Vlna Gold",
+      "streamUrl": "https://stream.radiovlna.sk/gold-hi.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/vlna-gold.png",
+      "description": "Zlaté hity, ktoré nikdy nezostarnú",
+      "descriptionEn": "Golden hits that never get old",
+      "enabled": "true"
+    },
+    "vlna-balady": {
+      "name": "Vlna Balady",
+      "streamUrl": "https://stream.radiovlna.sk/balady-hi.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/vlna-balady.png",
+      "description": "Najkrajšie balady",
+      "descriptionEn": "The most beautiful ballads",
+      "enabled": "true"
+    },
+    "vlna-party": {
+      "name": "Vlna Oldies Party",
+      "streamUrl": "https://stream.radiovlna.sk/party-hi.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/vlna-party.png",
+      "description": "Párty klasika",
+      "descriptionEn": "Party classics",
+      "enabled": "true"
+    },
+    "vlna-rock": {
+      "name": "Vlna Rock",
+      "streamUrl": "https://stream.radiovlna.sk/rock-hi.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/vlna-rock.png",
+      "description": "Rockové legendy",
+      "descriptionEn": "Rock legends",
+      "enabled": "true"
+    },
+    "vlna-vianoce": {
+      "name": "Vlna Vianoce",
+      "streamUrl": "https://stream.radiovlna.sk/xmas-hi.mp3",
+      "streamUrlBackup": "https://stream.radiovlna.sk/xmas-lo.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/vlna-vianoce.png",
+      "description": "Vianočné hity nonstop, od kolied po veľké klasiky",
+      "descriptionEn": "Christmas hits nonstop, from carols to the great classics",
+      "visibleUntil": "2027-01-10T23:59:00+01:00",
+      "enabled": "true"
+    },
+    "vlna-top1000": {
+      "name": "Vlna Top 1000",
+      "streamUrl": "https://stream.radiovlna.sk/top1000-hi.mp3",
+      "streamUrlBackup": "https://stream.radiovlna.sk/top1000-lo.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/vlna-top1000.png",
+      "description": "Tisícka hitov, ktorú ste vybrali vy",
+      "descriptionEn": "The top 1000 hits chosen by the listeners",
+      "visibleUntil": "2027-01-31T23:59:00+01:00",
+      "enabled": "true"
+    },
+    "expres-best-of-90s": {
+      "name": "Expres Best Of 90s",
+      "streamUrl": "https://stream.bauermedia.sk/best-of-90s-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/expres-best-of-90s.png",
+      "description": "Najväčšie hity 90. rokov",
+      "descriptionEn": "The biggest hits of the 90s",
+      "enabled": "true"
+    },
+    "expres-klub-90": {
+      "name": "Expres Klub 90",
+      "streamUrl": "https://stream.bauermedia.sk/klub-90-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/expres-klub-90.png",
+      "description": "Najväčšie tanečné hity 90. rokov",
+      "descriptionEn": "The biggest dance hits of the 90s",
+      "enabled": "true"
+    },
+    "expres-millennials": {
+      "name": "Expres Millennials",
+      "streamUrl": "https://stream.bauermedia.sk/millennials-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/expres-millennials.png",
+      "description": "Hity zo začiatku tisícročia",
+      "descriptionEn": "Hits from the 2000s",
+      "enabled": "true"
+    },
+    "expres-lovesongs": {
+      "name": "Expres Lovesongs",
+      "streamUrl": "https://stream.bauermedia.sk/lovesongs-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/expres-lovesongs.png",
+      "description": "Piesne o láske od 90. rokov po dnešok",
+      "descriptionEn": "Love songs from the 90s to today",
+      "enabled": "true"
+    },
+    "expres-detske-hity": {
+      "name": "Expres Detské hity",
+      "streamUrl": "https://stream.bauermedia.sk/detske-hity-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/expres-detske-hity.png",
+      "description": "Detské pesničky pre malých aj veľkých",
+      "descriptionEn": "Children's songs for the whole family",
+      "enabled": "true"
+    },
+    "europa2-top40": {
+      "name": "Europa 2 Top 40",
+      "streamUrl": "https://stream.bauermedia.sk/top-40-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/europa2-top40.png",
+      "description": "Najväčšie hity súčasnosti",
+      "descriptionEn": "Today's biggest hits",
+      "enabled": "true"
+    },
+    "europa2-zvuk-ulice": {
+      "name": "Europa 2 Zvuk ulice",
+      "streamUrl": "https://stream.bauermedia.sk/zvuk-ulice-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/europa2-zvuk-ulice.png",
+      "description": "Slovenský a český rap a hip-hop",
+      "descriptionEn": "Slovak and Czech rap and hip-hop",
+      "enabled": "true"
+    },
+    "europa2-radio-show": {
+      "name": "Europa 2 Radio Show",
+      "streamUrl": "https://stream.bauermedia.sk/radio-show-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/europa2-radio-show.png",
+      "description": "Vitaj v klube!",
+      "descriptionEn": "Welcome to the club!",
+      "enabled": "true"
+    },
+    "europa2-fitness": {
+      "name": "Europa 2 Fitness",
+      "streamUrl": "https://stream.bauermedia.sk/fitness-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/europa2-fitness.png",
+      "description": "Sila, ktorú potrebuješ",
+      "descriptionEn": "The power you need",
+      "enabled": "true"
+    },
+    "melody-najkrajsie-sladaky": {
+      "name": "Melody Najkrajšie slaďáky",
+      "streamUrl": "https://stream.bauermedia.sk/najkrajsie-sladaky-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/melody-najkrajsie-sladaky.png",
+      "description": "Zamilované pesničky, ktoré pohladia dušu",
+      "descriptionEn": "Romantic songs that touch the heart",
+      "enabled": "true"
+    },
+    "melody-best-of-80s": {
+      "name": "Melody Best Of 80s",
+      "streamUrl": "https://stream.bauermedia.sk/best-of-80s-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/melody-best-of-80s.png",
+      "description": "Svetové a domáce hity 80. rokov",
+      "descriptionEn": "World and Slovak hits of the 80s",
+      "enabled": "true"
+    },
+    "melody-ceskoslovenska-diskoteka": {
+      "name": "Melody Československá diskotéka",
+      "streamUrl": "https://stream.bauermedia.sk/ceskoslovenska-diskoteka-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/melody-ceskoslovenska-diskoteka.png",
+      "description": "České a slovenské tanečné hity rokov minulých",
+      "descriptionEn": "Czech and Slovak dance hits of the past",
+      "enabled": "true"
+    },
+    "melody-filmove-hity": {
+      "name": "Melody Filmové hity",
+      "streamUrl": "https://stream.bauermedia.sk/filmove-hity-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/melody-filmove-hity.png",
+      "description": "Filmové hity, ktoré vstúpili do histórie",
+      "descriptionEn": "Movie hits that made history",
+      "enabled": "true"
+    },
+    "melody-oldies-party": {
+      "name": "Melody Oldies Party",
+      "streamUrl": "https://stream.bauermedia.sk/oldies-party-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/melody-oldies-party.png",
+      "description": "Najväčšie tanečné hity, aké kedy vznikli",
+      "descriptionEn": "The greatest dance hits ever made",
+      "enabled": "true"
+    },
+    "rock-classic-rock": {
+      "name": "Rádio Rock Classic Rock",
+      "streamUrl": "https://stream.bauermedia.sk/classic-rock-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/rock-classic-rock.png",
+      "description": "Rockové klasiky zo 60., 70. a 80. rokov",
+      "descriptionEn": "Rock classics from the 60s, 70s and 80s",
+      "enabled": "true"
+    },
+    "rock-grunge-90s": {
+      "name": "Rádio Rock Grunge 90s",
+      "streamUrl": "https://stream.bauermedia.sk/grunge-90s-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/rock-grunge-90s.png",
+      "description": "Surový grunge, ktorý zmenil rockovú scénu",
+      "descriptionEn": "Raw grunge that changed the rock scene",
+      "enabled": "true"
+    },
+    "rock-hard-rock": {
+      "name": "Rádio Rock Hard Rock",
+      "streamUrl": "https://stream.bauermedia.sk/hard-rock-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/rock-hard-rock.png",
+      "description": "Poriadna nálož tvrdej hudby",
+      "descriptionEn": "A solid dose of hard rock",
+      "enabled": "true"
+    },
+    "rock-rockove-balady": {
+      "name": "Rádio Rock Rockové balady",
+      "streamUrl": "https://stream.bauermedia.sk/rockove-balady-hi.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/rock-rockove-balady.png",
+      "description": "Najväčšie rockové balady všetkých čias",
+      "descriptionEn": "The greatest rock ballads of all time",
+      "enabled": "true"
+    },
+    "regina-zapad": {
+      "name": "Rádio Regina Západ",
+      "streamUrl": "https://icecast.stv.livebox.sk/regina-ba_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/regina-zapad.png",
+      "description": "Regionálne vysielanie pre západ Slovenska",
+      "descriptionEn": "Regional broadcasting for western Slovakia",
+      "enabled": "false"
+    },
+    "regina-stred": {
+      "name": "Rádio Regina Stred",
+      "streamUrl": "https://icecast.stv.livebox.sk/regina-bb_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/regina-stred.png",
+      "description": "Regionálne vysielanie pre stred Slovenska",
+      "descriptionEn": "Regional broadcasting for central Slovakia",
+      "enabled": "false"
+    },
+    "regina-vychod": {
+      "name": "Rádio Regina Východ",
+      "streamUrl": "https://icecast.stv.livebox.sk/regina-ke_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/regina-vychod.png",
+      "description": "Regionálne vysielanie pre východ Slovenska",
+      "descriptionEn": "Regional broadcasting for eastern Slovakia",
+      "enabled": "false"
+    },
+    "devin": {
+      "name": "Rádio Devín",
+      "streamUrl": "https://icecast.stv.livebox.sk/devin_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/devin.png",
+      "description": "Umenie a kultúra",
+      "descriptionEn": "Art and culture",
+      "enabled": "false"
+    },
+    "patria": {
+      "name": "Rádio Patria",
+      "streamUrl": "https://icecast.stv.livebox.sk/patria_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/patria.png",
+      "description": "Vysielanie pre národnosti",
+      "descriptionEn": "Broadcasting for national minorities",
+      "enabled": "false"
+    },
+    "rsi": {
+      "name": "Radio Slovakia International",
+      "streamUrl": "https://icecast.stv.livebox.sk/rsi_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/rsi.png",
+      "description": "Zahraničné vysielanie STVR",
+      "descriptionEn": "STVR's international service",
+      "enabled": "false"
+    },
+    "litera": {
+      "name": "Rádio Litera",
+      "streamUrl": "https://icecast.stv.livebox.sk/litera_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/litera.png",
+      "description": "Literatúra a rozhlasové hry",
+      "descriptionEn": "Literature and radio drama",
+      "enabled": "false"
+    },
+    "junior": {
+      "name": "Rádio Junior",
+      "streamUrl": "https://icecast.stv.livebox.sk/junior_128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/junior.png",
+      "description": "Rádio pre deti",
+      "descriptionEn": "Radio for children",
+      "enabled": "false"
+    },
+    "viva": {
+      "name": "Rádio VIVA",
+      "streamUrl": "https://stream.sepia.sk/viva128.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/viva.png",
+      "description": "Hity a správy z regiónov",
+      "descriptionEn": "Hits and news from the regions",
+      "enabled": "true"
+    },
+    "beta": {
+      "name": "Rádio Beta",
+      "streamUrl": "https://radio.beta.sk/audio-proxy/beta_live_high",
+      "streamUrlBackup": "https://radio.beta.sk/audio-proxy/beta_live_low",
+      "logoUrl": "https://www.piesok.com/radia-loga/beta.png",
+      "description": "Rádio pre celú rodinu z Hornej Nitry",
+      "descriptionEn": "Radio for the whole family from Upper Nitra",
+      "enabled": "true"
+    },
+    "beta-8090": {
+      "name": "Beta 80s a 90s",
+      "streamUrl": "https://radio.beta.sk/audio-proxy/beta_80a90",
+      "logoUrl": "https://www.piesok.com/radia-loga/beta-8090.png",
+      "description": "Hity 80. a 90. rokov",
+      "descriptionEn": "Hits of the 80s and 90s",
+      "enabled": "true"
+    },
+    "beta-cz-sk": {
+      "name": "Beta CZ & SK hity",
+      "streamUrl": "https://radio.beta.sk/audio-proxy/beta_cspop",
+      "logoUrl": "https://www.piesok.com/radia-loga/beta-cz-sk.png",
+      "description": "České a slovenské hity",
+      "descriptionEn": "Czech and Slovak hits",
+      "enabled": "true"
+    },
+    "beta-jubilanti": {
+      "name": "Beta Jubilanti",
+      "streamUrl": "https://radio.beta.sk/audio-proxy/beta_jubilanti",
+      "logoUrl": "https://www.piesok.com/radia-loga/beta-jubilanti.png",
+      "description": "Hráme jubilantom",
+      "descriptionEn": "Songs for those celebrating",
+      "enabled": "true"
+    },
+    "bbfm": {
+      "name": "BB FM rádio",
+      "streamUrl": "https://stream.bbfm.sk:18443/bbfm128.mp3",
+      "streamUrlBackup": "https://stream.bbfm.sk:18443/bbfm64.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/bbfm.png",
+      "description": "...naše bystrické rádio",
+      "descriptionEn": "...our Bystrica radio",
+      "enabled": "true"
+    },
+    "sirava": {
+      "name": "Rádio Šírava",
+      "streamUrl": "https://stream.sepia.sk/radiosirava.mp3",
+      "streamUrlBackup": "https://stream.sepia.sk:8000/radiosirava.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/sirava.png",
+      "description": "Regionálne rádio z Michaloviec",
+      "descriptionEn": "Regional radio from Michalovce",
+      "enabled": "true"
+    },
+    "frontinus": {
+      "name": "Rádio Frontinus",
+      "streamUrl": "https://stream.frontinus.sk:8888/frontinus128.mp3",
+      "streamUrlBackup": "https://stream.frontinus.sk:8888/frontinus48.aac",
+      "logoUrl": "https://www.piesok.com/radia-loga/frontinus.png",
+      "description": "Regionálne rádio v Žilinskom kraji",
+      "descriptionEn": "Regional radio in the Žilina region",
+      "enabled": "true"
+    },
+    "skyradio": {
+      "name": "SKY Rádio",
+      "streamUrl": "https://live.skyradio.sk/sky128",
+      "streamUrlBackup": "https://live.skyradio.sk/sky64",
+      "logoUrl": "https://www.piesok.com/radia-loga/skyradio.png",
+      "description": "To pravé východniarske rádio, hráme božSKY",
+      "descriptionEn": "Regional radio for the Košice and Prešov regions",
+      "enabled": "true"
+    },
+    "lumen": {
+      "name": "Rádio Lumen",
+      "streamUrl": "https://audio.lumen.sk/live128.mp3",
+      "streamUrlBackup": "https://audio.lumen.sk/live64.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/lumen.png",
+      "logoVersion": 2,
+      "description": "Kresťanské rádio",
+      "descriptionEn": "Christian radio",
+      "enabled": "true"
+    },
+    "sirava-vianoce": {
+      "name": "Rádio Šírava Vianoce",
+      "streamUrl": "https://stream.sepia.sk/radiosirava-vianoce.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/sirava-vianoce.png",
+      "description": "Vianočné piesne",
+      "descriptionEn": "Christmas songs",
+      "visibleFrom": "2026-11-26T11:42:00+01:00",
+      "visibleUntil": "2027-01-06T23:59:00+01:00",
+      "enabled": "true"
+    },
+    "radiox": {
+      "name": "Rádio X",
+      "streamUrl": "https://api.radiox.sk/radiox_128.mp3",
+      "streamUrlBackup": "https://api.radiox.sk/radiox_64.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/radiox.png",
+      "description": "Tvoje študentské rádio",
+      "descriptionEn": "Your student radio",
+      "enabled": "true"
+    },
+    "radiox-alternativa": {
+      "name": "Rádio X Alternatíva",
+      "streamUrl": "https://api.radiox.sk/alternative.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/radiox-alternativa.png",
+      "description": "Alternatívna hudba",
+      "descriptionEn": "Alternative music",
+      "enabled": "true"
+    },
+    "radiox-chillout": {
+      "name": "Rádio X Chillout",
+      "streamUrl": "https://api.radiox.sk/chillout.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/radiox-chillout.png",
+      "description": "Pokojná hudba na oddych",
+      "descriptionEn": "Calm music to unwind",
+      "enabled": "true"
+    },
+    "radiox-dance": {
+      "name": "Rádio X Dance",
+      "streamUrl": "https://api.radiox.sk/dance.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/radiox-dance.png",
+      "description": "Tanečná hudba",
+      "descriptionEn": "Dance music",
+      "enabled": "true"
+    },
+    "radiox-dnb": {
+      "name": "Rádio X DNB",
+      "streamUrl": "https://api.radiox.sk/dnb.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/radiox-dnb.png",
+      "description": "Drum and bass",
+      "descriptionEn": "Drum and bass",
+      "enabled": "true"
+    },
+    "radiox-folklor": {
+      "name": "Rádio X Folklór",
+      "streamUrl": "https://api.radiox.sk/ludovky.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/radiox-folklor.png",
+      "description": "Ľudová hudba",
+      "descriptionEn": "Folk music",
+      "enabled": "true"
+    },
+    "radiox-metal": {
+      "name": "Rádio X Metal",
+      "streamUrl": "https://api.radiox.sk/metal.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/radiox-metal.png",
+      "description": "Metal",
+      "descriptionEn": "Metal",
+      "enabled": "true"
+    },
+    "radiox-oldies": {
+      "name": "Rádio X Oldies",
+      "streamUrl": "https://api.radiox.sk/oldies.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/radiox-oldies.png",
+      "description": "Staršie hity",
+      "descriptionEn": "Older hits",
+      "enabled": "true"
+    },
+    "radiox-mood": {
+      "name": "Rádio X Mood",
+      "streamUrl": "https://api.radiox.sk/mood.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/radiox-mood.png",
+      "description": "Mood X je tvoj",
+      "descriptionEn": "Mood music",
+      "enabled": "true"
+    },
+    "kiks": {
+      "name": "Rádio KIKS",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_hq.mp3",
+      "streamUrlBackup": "https://online.radiokiks.sk:8000/kiks_64.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks.png",
+      "description": "Tvoj priateľ z mladých čias",
+      "descriptionEn": "Hits of the 80s, 90s and early 2000s",
+      "enabled": "true"
+    },
+    "kiks-rock": {
+      "name": "Rádio KIKS Rock Music",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_rock.mp3",
+      "streamUrlBackup": "https://online.radiokiks.sk:8000/kiks_rock64.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks-rock.png",
+      "description": "Tvrdšie. Hlasnejšie. Bez kompromisov.",
+      "descriptionEn": "Rock and metal",
+      "metadataOrder": "title-artist",
+      "enabled": "true"
+    },
+    "kiks-big80s": {
+      "name": "Rádio KIKS BIG 80s",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_big80s.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks-big80s.png",
+      "description": "Osemdesiatky, aké si pamätáš",
+      "descriptionEn": "The 80s as you remember them",
+      "enabled": "true"
+    },
+    "kiks-big90s": {
+      "name": "Rádio KIKS BIG 90s",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_big90s.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks-big90s.png",
+      "description": "Deväťdesiatky v plnej sile",
+      "descriptionEn": "The 90s at full power",
+      "enabled": "true"
+    },
+    "kiks-czsk": {
+      "name": "Rádio KIKS Československo",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_czsk.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks-czsk.png",
+      "description": "Naša muzika, naše hity",
+      "descriptionEn": "Czech and Slovak hits",
+      "enabled": "true"
+    }
+  }
+}
