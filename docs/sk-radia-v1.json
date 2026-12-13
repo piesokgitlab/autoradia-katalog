@@ -12,7 +12,7 @@
       "nameEn": "Internet radio",
       "color": "#8A2BFF",
       "icon": "dot.radiowaves.left.and.right",
-      "radios": ["funradio-dance", "funradio-chill", "funradio-8090", "funradio-cz-sk", "funradio-milenialky", "funradio-vianoce", "vlna-gold", "vlna-balady", "vlna-party", "vlna-rock", "vlna-vianoce", "vlna-top1000", "expres-best-of-90s", "expres-klub-90", "expres-millennials", "expres-lovesongs", "expres-detske-hity", "europa2-top40", "europa2-zvuk-ulice", "europa2-radio-show", "europa2-fitness", "melody-najkrajsie-sladaky", "melody-best-of-80s", "melody-ceskoslovenska-diskoteka", "melody-filmove-hity", "melody-oldies-party", "rock-classic-rock", "rock-grunge-90s", "rock-hard-rock", "rock-rockove-balady", "beta-8090", "beta-cz-sk", "beta-jubilanti", "sirava-vianoce", "radiox", "radiox-alternativa", "radiox-chillout", "radiox-dance", "radiox-dnb", "radiox-folklor", "radiox-metal", "radiox-oldies", "radiox-mood"]
+      "radios": ["funradio-dance", "funradio-chill", "funradio-8090", "funradio-cz-sk", "funradio-milenialky", "funradio-vianoce", "vlna-gold", "vlna-balady", "vlna-party", "vlna-rock", "vlna-vianoce", "vlna-top1000", "expres-best-of-90s", "expres-klub-90", "expres-millennials", "expres-lovesongs", "expres-detske-hity", "europa2-top40", "europa2-zvuk-ulice", "europa2-radio-show", "europa2-fitness", "melody-najkrajsie-sladaky", "melody-best-of-80s", "melody-ceskoslovenska-diskoteka", "melody-filmove-hity", "melody-oldies-party", "rock-classic-rock", "rock-grunge-90s", "rock-hard-rock", "rock-rockove-balady", "beta-8090", "beta-cz-sk", "beta-jubilanti", "sirava-vianoce", "radiox", "radiox-alternativa", "radiox-chillout", "radiox-dance", "radiox-dnb", "radiox-folklor", "radiox-metal", "radiox-oldies", "radiox-mood", "kiks", "kiks-rock", "kiks-big80s", "kiks-big90s", "kiks-czsk"]
     },
     {
       "name": "Regionálne",
@@ -588,6 +588,49 @@
       "logoUrl": "https://www.piesok.com/radia-loga/radiox-mood.png",
       "description": "Mood X je tvoj",
       "descriptionEn": "Mood music",
+      "enabled": "true"
+    },
+    "kiks": {
+      "name": "Rádio KIKS",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_hq.mp3",
+      "streamUrlBackup": "https://online.radiokiks.sk:8000/kiks_64.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks.png",
+      "description": "Tvoj priateľ z mladých čias",
+      "descriptionEn": "Hits of the 80s, 90s and early 2000s",
+      "enabled": "true"
+    },
+    "kiks-rock": {
+      "name": "Rádio KIKS Rock Music",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_rock.mp3",
+      "streamUrlBackup": "https://online.radiokiks.sk:8000/kiks_rock64.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks-rock.png",
+      "description": "Tvrdšie. Hlasnejšie. Bez kompromisov.",
+      "descriptionEn": "Rock and metal",
+      "metadataOrder": "title-artist",
+      "enabled": "true"
+    },
+    "kiks-big80s": {
+      "name": "Rádio KIKS BIG 80s",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_big80s.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks-big80s.png",
+      "description": "Osemdesiatky, aké si pamätáš",
+      "descriptionEn": "The 80s as you remember them",
+      "enabled": "true"
+    },
+    "kiks-big90s": {
+      "name": "Rádio KIKS BIG 90s",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_big90s.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks-big90s.png",
+      "description": "Deväťdesiatky v plnej sile",
+      "descriptionEn": "The 90s at full power",
+      "enabled": "true"
+    },
+    "kiks-czsk": {
+      "name": "Rádio KIKS Československo",
+      "streamUrl": "https://online.radiokiks.sk:8000/kiks_czsk.mp3",
+      "logoUrl": "https://www.piesok.com/radia-loga/kiks-czsk.png",
+      "description": "Naša muzika, naše hity",
+      "descriptionEn": "Czech and Slovak hits",
       "enabled": "true"
     }
   }
