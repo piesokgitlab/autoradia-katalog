@@ -633,15 +633,5 @@
       "descriptionEn": "Czech and Slovak hits",
       "enabled": "true"
     }
-  },
-  "messages": [
-    {
-      "id": "msg-20261220-x75xt",
-      "type": "banner",
-      "level": "warning",
-      "title": "Výpadok rádií X",
-      "text": "Rádiá X majú momentálne technický výpadok. Chyba je na strane rádia. Ďakujeme za trpezlivosť",
-      "enabled": "true"
-    }
-  ]
+  }
 }
